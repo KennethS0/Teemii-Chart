@@ -1,0 +1,24 @@
+apiVersion: v1
+entries:
+  teemii:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2026-01-18T16:53:17.061505528-06:00"
+    description: Teemii application
+    digest: adda4fb9b3060b899fdbef63df3b813d217e44e8ced27800661fb47005ddf775
+    name: teemii
+    type: application
+    urls:
+    - teemii-0.2.0.tgz
+    version: 0.2.0
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2026-01-18T16:53:17.061335733-06:00"
+    description: Teemii application
+    digest: 0f8bef81d78c6f4170c51a7cbc2559f7f86ca1757825e3d914caa2b36d1bd6f1
+    name: teemii
+    type: application
+    urls:
+    - teemii-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-01-18T16:53:17.061064304-06:00"
